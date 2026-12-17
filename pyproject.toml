@@ -1,0 +1,26 @@
+[project]
+name = "shorts-reframe"
+version = "0.1.0"
+description = "Turn part of a landscape video into a 9:16 clip for Shorts, Reels and TikTok, with optional captions"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Fanly" }]
+keywords = ["ffmpeg", "shorts", "reels", "tiktok", "9:16", "whisper", "captions", "cli"]
+
+[project.urls]
+Homepage = "https://aiclipper.org/"
+
+[project.scripts]
+shorts-reframe = "shorts_reframe:main"
+
+[project.optional-dependencies]
+captions = ["openai-whisper"]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["shorts_reframe"]
